@@ -7,3 +7,6 @@ body{padding-bottom:90px}
 .site-switcher a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media(max-width:360px){.site-switcher a{min-width:72px;padding-inline:13px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){.site-switcher a{transition:none}}
+/* Five destinations: keep the dock inside narrow screens. */
+@media(max-width:540px){.site-switcher{max-width:calc(100vw - 12px);padding:3px;gap:0}.site-switcher a{min-width:0;padding:0 2.1vw;min-height:42px;font-size:clamp(11px,3.3vw,13px)}}
+@media(max-width:370px){.site-switcher a{padding-inline:1.65vw}}
